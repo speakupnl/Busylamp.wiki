@@ -13,7 +13,7 @@
 ![Materials](https://raw.githubusercontent.com/florianoverkamp/Busylamp/master/media/materials.jpg)
 
 ## Cutting the print
-In this design we use some prototype PCB with the same size as the Nano. **_TODO add the exact X*Y size._** This means cutting up a PCB. We picked a 7x9cm piece, which can be cut in to 6 functional pieces of PCB for our purpose
+In this design we use some prototype PCB with the same size as the Nano. This means cutting up a PCB in to pieces with 7x15 holes. We picked a 7x9cm piece, which can be cut in to 6 functional pieces of PCB for our purpose
 
 ![Cutting the PCB](https://raw.githubusercontent.com/florianoverkamp/Busylamp/master/media/pcb-cutup.jpg)
 
