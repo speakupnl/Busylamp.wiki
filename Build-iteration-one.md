@@ -38,23 +38,26 @@ Note that we have chosen to solder the button connections on the top side of the
 ![Button to GND](https://raw.githubusercontent.com/florianoverkamp/Busylamp/master/media/buttontognd.jpg)
 
 ## Soldering the LED chips
+Connect wiring for 5V, GND and the LED data pin. The data pin connects to D5.
 
-## Soldering the LED string to GND
-led GND naar andere GND (overkant)
+![Pins for the LED](https://github.com/florianoverkamp/Busylamp/blob/master/media/led-connections.jpg)
 
-## Soldering the LED string to 5V
-led 5V naar 5V
+We've used individual WS2812 chips so we have soldered a chain, connecting each LED in a row. These LED chips do have a particular direction they need to be connected in, so keep an eye on the arrow at the back of the chips.
 
-## Soldering the LED string to Arduino D5
-led data naar D5
-
-bedrading knop bovenlangs
-bedrading leds onderlangs
+![LED strip](https://github.com/florianoverkamp/Busylamp/raw/master/media/led-strip.jpg)
 
 ## Soldering on the Nano
-nano ‘zwevend’ solderen
+Now it's time to hook up the Nano. Because we want to be able to reach the button without too much hassle it's important to solder it in a 'floating' fashion, i.e. don't press it down as far as possible.
+
+![The Nano, floating](https://github.com/florianoverkamp/Busylamp/raw/master/media/nano-floating.jpg)
 
 ## Upload the sketch
-firmware flashen
+Now it's time to upload the sketch. Open up your Arduino IDE, select the right device (we had clone Nano's so we also needed to pick the 'Old bootloader' setting). Flash the code.
 
 ## \O/
+
+![Finished!](https://github.com/florianoverkamp/Busylamp/raw/master/media/completed.jpg)
+
+You can now switch states by pressing the button or by sending commands over the serial port. The Nano also reports state changes so you could also do smart stuff on your PC if you listen to it.
+
+Feel free to modify, enhance and tinker. We'd love to see what you've done with it. Have fun!
