@@ -56,10 +56,13 @@ Now it's time to hook up the Nano. Because we want to be able to reach the butto
 ## Upload the sketch
 Now it's time to upload the sketch. Open up your Arduino IDE, select the right device (we had clone Nano's so we also needed to pick the 'Old bootloader' setting). Flash the code.
 
-## \O/
+## Done soldering \O/
 
 ![Finished!](https://github.com/florianoverkamp/Busylamp/raw/master/media/completed.jpg)
 
 You can now switch states by pressing the button or by sending commands over the serial port. The Nano also reports state changes so you could also do smart stuff on your PC if you listen to it.
+
+## Casing
+Grab your 3D printed case and put the contraption in there. We chose to glue on a simple pingpong ball, which makes for a nice diffuser.
 
 Feel free to modify, enhance and tinker. We'd love to see what you've done with it. Have fun!
