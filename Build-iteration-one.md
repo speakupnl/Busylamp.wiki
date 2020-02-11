@@ -1,6 +1,7 @@
 # Build iteration one
 
 ## Bill of materials
+![Materials](https://raw.githubusercontent.com/florianoverkamp/Busylamp/master/media/materials.jpg)
 
 * Arduino Nano (ATmega328) without the pinheaders soldered on
 * A couple of WS2812 LED chips (we use 4 or 6)
