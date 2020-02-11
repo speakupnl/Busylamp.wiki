@@ -18,6 +18,8 @@ In this design we use some prototype PCB with the same size as the Nano. This me
 ## Soldering pinheaders
 Surprise: We're not soldering the pinheaders on the Nano to start with. Instead, we will solder the pinheaders on to the prototype PCB. A nice way to do this is to use push the headers in to a breadboard so they will stay fixated while we solder.
 
+![Pinheaders on the PCB](https://raw.githubusercontent.com/florianoverkamp/Busylamp/master/media/pinheaders.jpg)
+
 ## Placing the tactile button
 knop plaatsen (vanaf 5e rij van bovenste eilandjes in het midden)
 
