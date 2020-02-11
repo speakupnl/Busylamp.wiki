@@ -48,6 +48,8 @@ We've used individual WS2812 chips so we have soldered a chain, connecting each 
 
 ![LED strip](https://github.com/florianoverkamp/Busylamp/raw/master/media/led-strip.jpg)
 
+In this example the LED's are in a straight row, but you can get a little creative here. We've tried a few models, folding the strip, making a circle or even a twist. It kind of depends what you want to be able to do in terms of 'special effects'. Do make sure it is small enough to fit inside the pingpong ball...
+
 ## Soldering on the Nano
 Now it's time to hook up the Nano. Because we want to be able to reach the button without too much hassle it's important to solder it in a 'floating' fashion, i.e. don't press it down as far as possible.
 
