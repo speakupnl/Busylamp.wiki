@@ -15,6 +15,8 @@
 ## Cutting the print
 In this design we use some prototype PCB with the same size as the Nano. **_TODO add the exact X*Y size._** This means cutting up a PCB. We picked a 7x9cm piece, which can be cut in to 6 functional pieces of PCB for our purpose
 
+![Cutting the PCB](https://raw.githubusercontent.com/florianoverkamp/Busylamp/master/media/pcb-cutup.jpg)
+
 ## Soldering pinheaders
 Surprise: We're not soldering the pinheaders on the Nano to start with. Instead, we will solder the pinheaders on to the prototype PCB. A nice way to do this is to use push the headers in to a breadboard so they will stay fixated while we solder.
 
