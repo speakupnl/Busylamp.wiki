@@ -3,7 +3,7 @@
 ## Bill of materials
 
 * Arduino Nano (ATmega328) without the pinheaders soldered on
-* A couple of WS2812 Led chips (we use 4)
+* A couple of WS2812 Led chips (we use 4 or 6)
 * Double Side Prototype PCB 7x9cm
 * Tactile button 6x6x6
 * Some wire
@@ -24,6 +24,8 @@ knop naar D2 (tip: zit strak naast elkaar dus niet door de gaatjes, draad niet e
 
 # Soldering the button to GND
 knop naar GND (draadbrugje zwart naar GND naast D2)
+
+# Soldering the LED chips
 
 # Soldering the LED string to GND
 led GND naar andere GND (overkant)
