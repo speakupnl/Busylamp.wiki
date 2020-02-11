@@ -7,6 +7,8 @@
 * Double Side Prototype PCB 7x9cm
 * Tactile button 6x6x6
 * Some wire
+* Pingpongball
+* Filament for your 3D printer
 
 ## Cutting the print
 In this design we use some prototype PCB with the same size as the Nano. **_TODO add the exact X*Y size._** This means cutting up a PCB. We picked a 7x9cm piece, which can be cut in to 6 functional pieces of PCB for our purpose
