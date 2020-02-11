@@ -33,7 +33,7 @@ Solder a connection from the button to D2. Because D2 is right next to the butto
 ## Soldering the button to GND
 Solder a connection from the button to GND. The Nano offers multiple GND pins, but an ideal one is the one right next to D2 (see above).
 
-If you're asking: Hey, where the pull-up resistor? You are right, we did not add one. This Nano has built-in circuits to handle this, and you can see in the sketch that we enabled the pin as INPUT_PULLUP. This should do the trick.
+If you're asking: Hey, where's the pull-up resistor? You are right, we did not add one. This Nano has built-in circuits to handle this, and you can see in the sketch that we enabled the pin as INPUT_PULLUP. This should do the trick.
 
 Note that we have chosen to solder the button connections on the top side of the PCB, and the LED connections on the bottom side. This is mostly personal preference though...
 
