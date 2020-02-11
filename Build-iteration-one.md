@@ -21,13 +21,21 @@ Surprise: We're not soldering the pinheaders on the Nano to start with. Instead,
 ![Pinheaders on the PCB](https://raw.githubusercontent.com/florianoverkamp/Busylamp/master/media/pinheaders.jpg)
 
 ## Placing the tactile button
-knop plaatsen (vanaf 5e rij van bovenste eilandjes in het midden)
+Solder the button on the PCB. The right spot is 5th row from the top, in the middle between the pinheaders.
+
+![Button placement](https://raw.githubusercontent.com/florianoverkamp/Busylamp/master/media/buttonplacement.jpg)
 
 ## Soldering the button to Arduino D2
-knop naar D2 (tip: zit strak naast elkaar dus niet door de gaatjes, draad niet eerst op maat maar afsnijden na solderen)
+Solder a connection from the button to D2. Because D2 is right next to the button a nice way to do this is to hold some wire aligned with the two soldering spots, and do not cut it until you have soldered the connections.
+
+![Button to D2](https://raw.githubusercontent.com/florianoverkamp/Busylamp/master/media/buttontod2.jpg)
 
 ## Soldering the button to GND
-knop naar GND (draadbrugje zwart naar GND naast D2)
+Solder a connection from the button to GND. The Nano offers multiple GND pins, but an ideal one is the one right next to D2 (see above).
+
+Note that we have chosen to solder the button connections on the top side of the PCB, and the LED connections on the bottom side. This is mostly personal preference though...
+
+![Button to GND](https://raw.githubusercontent.com/florianoverkamp/Busylamp/master/media/buttontognd.jpg)
 
 ## Soldering the LED chips
 
