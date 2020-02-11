@@ -5,7 +5,7 @@
 * Double Side Prototype PCB 7x9cm
 * Tactile button 6x6x6
 * Some wire
-* Pingpongball
+* Pingpong ball
 * Filament for your 3D printer
 
 ![Materials](https://raw.githubusercontent.com/florianoverkamp/Busylamp/master/media/materials.jpg)
