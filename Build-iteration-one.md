@@ -1,6 +1,4 @@
-# Build iteration one
-
-## Bill of materials
+# Bill of materials
 
 * Arduino Nano (ATmega328) without the pinheaders soldered on
 * A couple of WS2812 LED chips (we use 4 or 6)
@@ -23,31 +21,30 @@ Surprise: We're not soldering the pinheaders on the Nano to start with. Instead,
 ## Placing the tactile button
 knop plaatsen (vanaf 5e rij van bovenste eilandjes in het midden)
 
-# Soldering the button to Arduino D2
+## Soldering the button to Arduino D2
 knop naar D2 (tip: zit strak naast elkaar dus niet door de gaatjes, draad niet eerst op maat maar afsnijden na solderen)
 
-# Soldering the button to GND
+## Soldering the button to GND
 knop naar GND (draadbrugje zwart naar GND naast D2)
 
-# Soldering the LED chips
+## Soldering the LED chips
 
-# Soldering the LED string to GND
+## Soldering the LED string to GND
 led GND naar andere GND (overkant)
 
-# Soldering the LED string to 5V
+## Soldering the LED string to 5V
 led 5V naar 5V
 
-# Soldering the LED string to Arduino D5
+## Soldering the LED string to Arduino D5
 led data naar D5
 
 bedrading knop bovenlangs
 bedrading leds onderlangs
 
-# Soldering on the Nano
+## Soldering on the Nano
 nano ‘zwevend’ solderen
 
 ## Upload the sketch
 firmware flashen
 
 ## \O/
-
