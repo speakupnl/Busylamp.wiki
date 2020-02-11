@@ -63,6 +63,6 @@ You can now switch states by pressing the button or by sending commands over the
 Now it's time to upload the sketch. Open up your Arduino IDE, select the right device (we had clone Nano's so we also needed to pick the 'Old bootloader' setting). Flash the code.
 
 ## Casing
-Grab your 3D printed case and put the contraption in there. We chose to glue on a simple pingpong ball, which makes for a nice diffuser.
+Grab your 3D printed case and put the contraption in there. We chose to glue on a simple pingpong ball, which makes for a nice diffuser. Stick it to the back of your monitor or laptop with a piece of hook-and-loop fasteners (also known als velcro).
 
 Feel free to modify, enhance and tinker. We'd love to see what you've done with it. Have fun!
