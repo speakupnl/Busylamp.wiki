@@ -67,4 +67,6 @@ Now it's time to upload the sketch. Open up your Arduino IDE, select the right d
 ## Casing
 Grab your 3D printed case and put the contraption in there. We chose to glue on a simple pingpong ball, which makes for a nice diffuser. Stick it to the back of your monitor or laptop with a piece of hook-and-loop fasteners (also known als velcro).
 
+![Finished!](https://github.com/florianoverkamp/Busylamp/raw/master/media/lamponlaptop.jpg)
+
 Feel free to modify, enhance and tinker. We'd love to see what you've done with it. Have fun!
